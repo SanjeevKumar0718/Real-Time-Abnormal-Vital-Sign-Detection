@@ -1,0 +1,7 @@
+PatientID,HeartRate,BP_Systolic,BP_Diastolic,Temperature,SpO2,RespirationRate
+P001,75,120,80,36.8,98,18
+P002,95,135,85,37.4,94,20
+P003,110,150,95,38.5,85,24
+P004,88,118,78,36.6,97,19
+P005,102,145,90,38.2,89,22
+
